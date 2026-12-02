@@ -1,0 +1,13 @@
+{
+  "model": "qwen3.7-plus",
+  "temperature": 0,
+  "top_p": 0.8,
+  "thinking": "off",
+  "max_output_tokens": 16384,
+  "seed": 2026,
+  "image_max_side": 512,
+  "image_jpeg_quality": 85,
+  "max_recheck_rounds": 3,
+  "max_questions_per_round": 2,
+  "agent_framework": "refundauditor_v1"
+}

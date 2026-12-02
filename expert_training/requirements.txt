@@ -1,0 +1,8 @@
+torch
+torchvision
+transformers
+numpy
+Pillow
+opencv-python-headless
+pytorch-metric-learning
+tqdm
